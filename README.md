@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="White  Clean Minimalist Linkedin Banner.png" alt="Banner" width="100%" />
+  <img src="Black Minimalist Linkedin Banner.png" alt="Banner" width="100%" />
 </p>
